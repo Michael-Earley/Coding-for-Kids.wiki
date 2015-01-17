@@ -1,4 +1,4 @@
-**Notepad++ ** <http://notepad-plus-plus.org/>
+**`Notepad++` ** <http://notepad-plus-plus.org/>
 Free Source Code Editor for PCs allowing you to code in HTML, CSS, JavaScript and many more languages.
 
 **TextWrangler** <http://www.barebones.com/products/textwrangler/download.html>
