@@ -1,9 +1,14 @@
 # Welcome to the Glasnevin-NS wiki!
 
-This wiki is for kids who would like to learn to code. The primary languages are HTML, CSS and JavaScript which are the most popular languages in the world.
+This wiki is for kids who would like to learn to code. The primary languages are HTML, CSS and JavaScript which enables content to be delivered on the internet and are the most popular languages in the world. This site contains all the material from the coding lessons at Glasnevin National School.
 
 ## Introduction
-This site contains all the material from the coding lessons at Glasnevin National School. HTML, CSS and JavaScript are being covered.
+Coding is a language which computers understand and in the early days coding was abstract and difficult for most people to understand let alone do anything useful with. As computers now affect almost every aspect of our lives from shopping to saving lives in hospitals, the demand for people who can develop better applications means there will be many opportunities for those with coding skills. Even for those who haven't a strong interest in programming, the confidence of being able to speak with someone who does will help better collaboration and understanding which will provide better software which can improve our lives.
+
+Coding involves a mixture of maths, semantics, abstract thinking and problem solving skills which have secondary benefits for students. Understanding and discussing issues related to coding can also help with social issues such as understanding the difference between data that is encrypted and what is not and how this may affect their personal information which is stored online.
+
+## General note on software
+Any software being used will be free or open source software. If you wish to code after school, you will need access to a computer (not a tablet). You don't need a new PC as the requirements for programming are very low. Any PC or Mac that will run a word processor application will run the software needed to code. If you don't have access to a PC at home, your local library will have computers. Hopefully, you are now out of excuses not to learn programming on your own time.
 
 
 ## Source Code Editor
