@@ -1,6 +1,6 @@
 There have been some very interesting coders and mathematicians down through history and many are very alive and well today. Here are some of them.
 
-**Charles Babbage** was a mathematician, philosopher, inventor and mechanical engineer. Babbage is credited with inventing the first computer which was a mechanical device and is considered the 'father of the computer'.
+**Charles Babbage** was a mathematician, philosopher, inventor and mechanical engineer. Babbage is credited with inventing the first computer named the difference engine which was a mechanical device. Babbage is considered the 'father of the computer'.
 
 **Ada Lovelace** was an English mathematician and writer. Ada was a good friend of Charles Babbage who had invented a mechanical computing machine. Ada was way ahead of her time as she lived in England in the first part of the 1800s. Her ability to solve complex mathematical problems and interest in mechanical machines led her to publish very forward looking documents on how computers would work. She is recognised as being the first person to write an algorithm which is a step by step of operations to be carried out by a machine to complete a task.
 
