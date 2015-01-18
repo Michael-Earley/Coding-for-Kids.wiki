@@ -7,7 +7,7 @@ This site contains all the material from the coding lessons at Glasnevin Nationa
 
 
 ## Source Code Editor
-In order to create code for a webpage, you will need a special program called a source code editor. Sounds technical and fancy but it is an application like Microsoft word or Apple pages but is designed to help you code well. You can in fact write code in a simple text editor like notepad which comes with windows.
+In order to create code for a webpage, you will need a special program called a source code editor. Sounds technical and fancy but it is an application like Microsoft word or Apple pages but is designed to help you code well. You can in fact write code in a simple text editor like notepad which comes with windows or textedit for the mac.
 
 I recommend Notepad++ <http://notepad-plus-plus.org/> if you are using Windows or TextWrangler <http://www.barebones.com/products/textwrangler/download.html> if you are using an Apple Mac. Both are very similar and are free.
 
