@@ -29,3 +29,5 @@ The explanations of the code shown in class will be posted on the Github wiki. T
 
 There is some other fancy things that can be done with Github like forking (creating your own copy of the Glasnevin-NS code) which I will cover later once everyone gets used to Github.
 
+## Code Dojo
+If you wish to become involved in a coding club for young people, I highly recommend [Coder Dojo](https://coderdojo.com/). Coder Dojo is a voluntary organisation which has clubs all over Ireland and now all over the world. Check out the [Coder Dojo](https://coderdojo.com/) site and find one near you.
