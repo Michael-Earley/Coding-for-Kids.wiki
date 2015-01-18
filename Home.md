@@ -7,7 +7,7 @@ Coding is a language which computers understand and in the early days coding was
 
 Coding involves a mixture of maths, semantics, abstract thinking and problem solving skills which have secondary benefits for students. Understanding and discussing issues related to coding can also help with social issues such as understanding the difference between data that is encrypted and data that is not and how this may affect their personal information which is stored online.
 
-You don't need to go to college to learn how to code. In fact even if you study Computer Science, you will likely have to learn how to code on your own time. By the time many of today's primary school students reach college, a significant number of fortunate students will have had some experience of programming.
+You don't need to go to college to learn how to code. In fact even if you study Computer Science, you will likely have to learn how to code on your own time. By the time many of today's primary school students reach college, a significant number of fortunate students will have had some experience of programming. There has never been a more exciting time to learn to code.
 
 ## General note on software
 Any software being used will be free or open source (still free for learning) software. If you wish to code after school, you will need access to a computer (not a tablet). You don't need a new PC as the requirements for programming are very low. Any PC or Mac that will run a word processor application will run the software needed to code. If you don't have access to a PC at home, your local library will have computers. Hopefully, you are now out of excuses not to learn programming on your own time.
