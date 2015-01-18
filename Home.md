@@ -1,4 +1,4 @@
-# Welcome to the Glasnevin-NS wiki!
+# Welcome to the Coding for Kids wiki!
 
 This wiki is for kids who would like to learn to code. The primary languages are HTML, CSS and JavaScript which enables content to be delivered on the internet and are the most popular languages in the world. This site contains all the material from the coding lessons at Glasnevin National School.
 
