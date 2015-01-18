@@ -21,5 +21,6 @@ The browser is a client application. Client generally means a computer applicati
 The explanations of the code shown in class will be posted on the Github wiki. The code will be stored in either Gists which are small snippets of code which you can copy and paste to your source code editor or alternatively download. The projects which contain more than one file and folder will be stored in repositories. Repositories can be downloaded by either:
 * Downloading the code as a zip file and unzip the files to a folder on your PC or 
 * Alternatively you can click on 'Clone in Desktop' which is a fancy way of downloading a copy of the files to a folder on your desktop. If you haven't installed it previously, you will need prompted to install Github desktop version so you may need help to install the application. It requires a little work at first, but it will make it quicker and easier to download further sample code that is put up on Github for Glasnevin-NS.
+
 There is some other fancy things that can be done with Github like forking (creating your own copy of the Glasnevin-NS code) which I will cover later once everyone gets used to Github.
 
