@@ -10,7 +10,7 @@ Coding involves a mixture of maths, semantics, abstract thinking and problem sol
 You don't need to go to college to learn how to code. In fact even if you study Computer Science, you will likely have to learn how to code on your own time. By the time many of today's primary school students reach college, a significant number of fortunate students will have had some experience of programming.
 
 ## General note on software
-Any software being used will be free or open source software. If you wish to code after school, you will need access to a computer (not a tablet). You don't need a new PC as the requirements for programming are very low. Any PC or Mac that will run a word processor application will run the software needed to code. If you don't have access to a PC at home, your local library will have computers. Hopefully, you are now out of excuses not to learn programming on your own time.
+Any software being used will be free or open source (still free for learning) software. If you wish to code after school, you will need access to a computer (not a tablet). You don't need a new PC as the requirements for programming are very low. Any PC or Mac that will run a word processor application will run the software needed to code. If you don't have access to a PC at home, your local library will have computers. Hopefully, you are now out of excuses not to learn programming on your own time.
 
 
 ## Source Code Editor
