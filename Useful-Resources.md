@@ -15,4 +15,6 @@ There are numerous browsers available including Safari, Internet Explorer, Firef
 
 * Bootstrap <http://getbootstrap.com/> is a popular framework for styling websites.
 
-* Github <https://github.com/> is a repository for storing or hosting code.
+* Github <https://github.com/> is a repository for storing or hosting code. 
+
+** The examples used can be downloaded from repositories as zip files which can be opened in Notepad++ or Text Wrangler. Repositories often contain multiple files and folders. Some small snippets of code are stored as Gists which can also be downloaded as zip files which can be opened in Notepad++ or Text Wrangler. Gists will only
