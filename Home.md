@@ -16,3 +16,6 @@ After you start the editor, create a new document and save it as index.html. Sav
 
 ## Browser
 The browser is a client application. Client generally means a computer application which a person interacts with. There are numerous browsers available including Safari, Internet Explorer, Firefox, Chrome and Opera being a few. Google Chrome is very useful for programmers like you as it provides tools which you will use to check your code. Google Chrome is available for both Windows and Apple Mac at <https://www.google.com/chrome/browser/>.
+
+## Github
+The explanations of the code shown in class will be posted on the Github wiki. The code will be stored in either Gists which are small snippets of code which you can copy and paste to your source code editor or alternatively download. The projects which contain more than one file and folder will be stored in repositories. You can download these 
